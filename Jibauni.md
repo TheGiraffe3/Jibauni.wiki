@@ -49,14 +49,14 @@ The _Osra_ drone has 10 bunks, which may be changed downwards, and also is locke
 
 ## Fighting
 
-The Jibauni have pirate ships coming through the wormhole sometimes. Normally these are small and easily dealt with, but sometimes the Jibauni lose some big ships to the Bastions and Roosts that get through.
+The Jibauni have [pirate](https://github.com/endless-sky/endless-sky/blob/26cd1c279fccd56116ce10146ff1ff05c4213fc5/data/human/fleets.txt#L1831) ships coming through the wormhole sometimes. Normally these are small and easily dealt with, but sometimes the Jibauni lose some big ships to the [Bastions](https://github.com/endless-sky/endless-sky/blob/26cd1c279fccd56116ce10146ff1ff05c4213fc5/data/human/ships.txt#L428) and [Nests](https://github.com/endless-sky/endless-sky/blob/26cd1c279fccd56116ce10146ff1ff05c4213fc5/data/human/ships.txt#L2846) that get through.
 
-The Jibauni and the Rebel Jibauni have pretty even and constant warfare in Kateaza. The Disabled Remover gets (read: will) rid of disabled ships fairly quickly, so I have wondered about adding a repairer faction that repairs disabled ships. 
+The Jibauni and the Rebel Jibauni have even, constant warfare in Kateaza. The Disabled Remover gets (read: will hopefully get) rid of disabled ships fairly quickly, so I have wondered about adding a repairer faction that repairs disabled ships. 
 
-If you do the Jibauni storyline for long enough, the Jibauni and Rebel Jibauni will make peace. Then, once the Emerald Sword is discovered, the Sheragi and Diba will invade, and there will be battles there as well. 
+If you do the Jibauni storyline for long enough, the Jibauni and Rebel Jibauni will make peace. Then, once the Emerald Sword is discovered, the [Sheragi](https://github.com/TheGiraffe3/Jibauni/wiki/Sheragi) and [Diba](https://github.com/TheGiraffe3/Jibauni/wiki/Diba) will invade, and there will be battles there as well. 
 
-In addition, I am going to make it so that Heliarch ships are coming in to mine asteroids, and the Jibauni have managed to acquire some translator devices that way. However, they do not possess the know-how to take Jump Drives out of the ships, and cannot capture them due to high crew on board. Also, the Jibauni don’t love fighting the Heliarch, because the Punishers and like ships are so powerful to Jibauni standards that the Jibauni always lose many ships to disable one Heliarch ship. 
+In addition, I am going to make it so that [Heliarch](https://github.com/endless-sky/endless-sky/blob/26cd1c279fccd56116ce10146ff1ff05c4213fc5/data/coalition/coalition%20ships.txt#L397) ships are coming in to mine asteroids, and the Jibauni have managed to acquire some translator devices that way. However, they do not possess the know-how to take Jump Drives out of the ships, and cannot capture them due to high crew on board. Also, the Jibauni don’t love fighting the Heliarch, because the Punishers and like ships are so powerful to Jibauni standards that the Jibauni always lose many ships to disable one Heliarch ship. 
 
 ## Other Information
 
-The Quarg do not know/pay attention to the Jibauni much, and the Pug think of them as too minor to worry about, although they show some interest in the Sheragi.
+The [Quarg](https://github.com/endless-sky/endless-sky/tree/master/data/quarg) do not know/pay attention to the Jibauni much, and the [Pug](https://github.com/endless-sky/endless-sky/tree/master/data/pug) think of them as too minor to worry about, although they show some interest in the Sheragi.
