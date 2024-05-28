@@ -12,7 +12,7 @@ There are a few more battles, and then the Jibauni and Rebel Jibauni sign a peac
 
 After you have the event `zubenelhakrabi discovered`, which is achievable by doing the Emerald Sword mission chain, phase 2 of the storyline opens. 
 
-The Sheragi invade, and you are immediately given the option to join their side. If you do that, see [this](github.com/TheGiraffe3/Jibauni/wiki/Story-Ideas#main-plot-1). If not, there are several big battles, happening all over Jibauni space. The Jibauni finally make a big push into Sheragi space, and manage to take over two systems, but they then get stopped by ion storms. 
+The Sheragi invade, and you are immediately given the option to join their side. If you do not, there are several big battles, happening all over Jibauni space. The Jibauni finally make a big push into Sheragi space, and manage to take over two systems, but they then get stopped by ion storms. 
 For this reason, the Jibauni want peace, and so after some “diplomacy” they and the Sheragi  team up against the Diba. 
 To beat the Diba, you will have to have a ship about the power of an Emerald Sword. But if you have gotten this far, you will have one, so that shouldn’t be a problem. 
 
