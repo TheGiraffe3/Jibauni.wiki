@@ -14,7 +14,7 @@ Diba lore is basically some random Alpha decided to leave in his fancy Carrier, 
 ### Jibauni
 
 The Jibauni will probably have the biggest storyline. 
-They started about 2000 years before <first> <last> starts his/her journey. The Sheragi (see below) invaded them about 800 years before the player begins, and they have been fighting the Rebel Jibauni ever since then. They have also been attacked by some strange pink alien ship who kidnapped one of the Oracles, who are a (going to be) main element of Jibauni society. Humans would be paranoid about this, but the Jibauni are still welcoming-though they do so with wary thoughts. They have also been attacked by Heliarch ships jumping in to mine asteroids, and have stolen a translation device from one of them.
+They started about 2000 years before the player starts his/her journey. The Sheragi (see below) invaded them about 800 years before the player begins, and they have been fighting the Rebel Jibauni ever since then. They have also been attacked by some strange pink alien ship who kidnapped one of the Oracles, who are a (going to be) main element of Jibauni society. Humans would be paranoid about this, but the Jibauni are still welcoming-though they do so with wary thoughts. In addition, they have been attacked by Heliarch ships jumping in to mine asteroids, and have stolen a translation device from one of them.
 
 ### Sheragi
 
@@ -31,4 +31,6 @@ I have not yet added an official credits.txt file, but [@Petersupes](https://git
 
 ## Helping
 
-If you would like to help, fork the repository, make your changes and create a Pull Request. 
+Contributions are welcome! Below is how to if you are new to GitHub. 
+
+If you would like to help, fork the repository, make your changes and create a Pull Request. See docs.github.com for more help. 
