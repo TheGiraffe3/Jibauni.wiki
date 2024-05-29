@@ -24,10 +24,10 @@ The Ithquaya to the Diba is what a Scrapper is to pirates. It is the most widely
 ![Arbquaya](https://github.com/TheGiraffe3/Jibauni/blob/main/images/ship/arbquaya.png)
 The Arbquaya is closer to a Mule. It can carry one fighter, but it also holds four Diba Lasers. 
 
-![Tahquaya](https://github.com/TheGiraffe3/Jibauni/blob/main/images/ship/tahquaya.png)
-The Tahquaya carries two fighters, like the Nest. But with eight Diba Lasers, it is quite potent on its own. 
-
 ![Tamquaya](https://github.com/TheGiraffe3/Jibauni/blob/main/images/ship/tamquaya.png)
+The Tamquaya carries two fighters, like the Nest. But with eight Diba Lasers, it is quite potent on its own. 
+
+![Tahquaya](https://github.com/TheGiraffe3/Jibauni/blob/main/images/ship/tahquaya.png)
 With four fighters and sixteen lasers, this is the capital ship of any Diba fleet. Think of it as a Carrier in human space. 
 
 ## Fighting
