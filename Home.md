@@ -19,7 +19,7 @@ They started about 2000 years before the player starts his/her journey. The Sher
 
 There is no established lore reason why the Sheragi still exist, so I made one. That reason is that they were fleeing from their civil war, and because they were going at sub-light speeds, they only met the Jibauni 800 years ago. Being driven off in a 100 year long war, they went a bit longer and only settled their planets 300 years ago. 
 
-### Heliarch (Jibauni)
+## Heliarch (Jibauni)
 
 The Heliarch are only in this for profit. They have figured out that there are valuable asteroids in Jibauni space. They jump in, figuring that they are powerful enough to decimate any Jibauni ship that attacks. They are basically correct.  
 
@@ -29,4 +29,4 @@ I have not yet added an official credits.txt file, but [@Petersupes](https://git
 
 ## Helping
 
-Contributions are welcome! As the README says, currently the most-needed changes are making ship sprites and outfit images. There should be Blender and GIMP files along with the .jpg images. I would appreciate it if the ships/outfits were all in the same style, but that is not an absolute necessity. 
+Contributions are welcome! As the README says, currently the most-needed help has to do with making ship sprites and outfit images. There should be Blender and GIMP files along with the .jpg images. I would appreciate it if the ships/outfits were all in the same style, but that is not an absolute necessity. 
