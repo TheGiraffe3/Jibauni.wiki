@@ -23,10 +23,10 @@ There is no established lore reason why the Sheragi still exist, so I made one. 
 
 The Heliarch are only in this for profit. They have figured out that there are valuable asteroids in Jibauni space. They jump in, figuring that they are powerful enough to decimate any Jibauni ship that attacks. They are basically correct.  
 
-## Credits
+# Credits
 
 I have not yet added an official credits.txt file, but [@Petersupes](https://github.com/Petersupes) made the Sheragi images except for the Particle Shielding; [@comnom](https://github.com/comnom) made the ramscoop and fuel pod; Ferociousfiend made the non-Daltaq generators; [@Amazinite](https://github.com/Amazinite) made the star, Small Laser, and Zarwal Turret; [@TheronEpic](https://github.com/TheronEpic) made the Jibauni Shield Generators and the Tiny Bunk Room; [@Makuta-Miras](https://github.com/Makuta-Miras) made the Jibauni Anti-Missile, Medium Laser, and Zarhal Turret; the rest are from [Shields Up](https://github.com/Amazinite/Shields-Up). 
 
-## Helping
+# Helping
 
 Contributions are welcome! As the README says, currently the most-needed help has to do with making ship sprites and outfit images. There should be Blender and GIMP files along with the .jpg images. I would appreciate it if the ships/outfits were all in the same style, but that is not an absolute necessity. 
