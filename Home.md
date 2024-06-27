@@ -29,4 +29,4 @@ I have not yet added an official credits.txt file, but [@Petersupes](https://git
 
 # Helping
 
-Contributions are welcome! As the README says, currently the most-needed help has to do with making ship sprites and outfit images. There should be Blender and GIMP files along with the .jpg images. I would appreciate it if the ships/outfits were all in the same style, but that is not an absolute necessity. 
+Contributions are welcome! As the README says, currently the most-needed help has to do with making ship sprites and outfit images. Look [here](https://github.com/TheGiraffe3/Jibauni/wiki/Image-Creating) to learn more. 
