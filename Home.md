@@ -19,4 +19,4 @@ They started about 2000 years before the player starts his/her journey. The Jiba
 
 # Helping
 
-Contributions are welcome! As the README says, currently the most-needed help has to do with making ship sprites and outfit images. Look [here](https://github.com/TheGiraffe3/Jibauni/wiki/Image-Creating) to learn more. 
+Contributions are welcome! As the README says, currently the most-needed help is making outfit sprites. See the [Image Creating](https://github.com/TheGiraffe3/Jibauni/wiki/Image-Creating) wiki page to learn more. 
