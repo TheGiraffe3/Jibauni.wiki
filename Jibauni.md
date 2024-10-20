@@ -24,13 +24,14 @@ The Jibauni and the Rebel Jibauni have even, constant warfare in Kateaza. Eventu
 ### Growing up in Jibauni space
 
 Your family would be deeply religious. It is highly likely that you have been to Lamalmuq at least once, and probably more than that. In addition, you probably have relatives on Baitoon, and have visited them many times. You can never remember going hungry, or not having enough to drink.
+You either go to a well-kept public school or do homeschooling. If you go to public school, everybody you meet would be polite.
 There would be about six children in the family. It is not impossible that the whole set of Jibauni is the crew on a ship. If not, then the father either works in the tourist business or the mining business.
 Unless the father is employed by the government...
 
 ### Growing up in Rebel space
 
 This would be astonishingly different from normal Jibauni space.
-Conditions are terrible, and it is quite possible that both parents serve in the military, leaving their children at home, a lot of times without food.
+Conditions are terrible, and it is quite possible that both parents serve in the military, leaving their children at home, a lot of times without food and schooling. There may not even be shelter.
 Robbery is common, and legal buying and selling a rarity.
 
 ### Other Information
