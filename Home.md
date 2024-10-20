@@ -1,22 +1,10 @@
-# What this plugin does
+# Diba History
 
-Note that this may not reflect the most recent lore. Instead see the [discussion](https://github.com/endless-sky/endless-sky/discussions/10402).
-
-This plugin adds the [Jibauni](https://github.com/TheGiraffe3/Jibauni/wiki/Jibauni) and the [Diba](https://github.com/TheGiraffe3/Jibauni/wiki/Diba) as a plugin for the free open-source game [Endless Sky](github.com/endless-sky/endless-sky). More information about each faction is available by clicking on the links.
+The basic history of the Diba is that some Alphas decided to leave in a Carrier, fleeing from the avenging might of the Republic. They stopped in Jibauni space, kidnapped a Jibauni Oracle, and left to build a robotic fleet to end up destroying the Navy. 
 
 
-# Lore
+# Jibauni History
 
-## Diba
-
-You will never be able to be on the Diba side. 
-Diba lore is basically some random Alpha decided to leave in his fancy Carrier, stopped in Jibauni space, stole whatever he wanted (a Jibauni Oracle) and left to build his own robotic fleet and completely destroy all of the Navy ships he loathes so badly. 
-
-## Jibauni
-
-The Jibauni will probably have the biggest storyline. 
-They started about 2000 years before the player starts his/her journey. The Jibauni have been fighting the Rebel Jibauni for about 800 years. They have also been attacked by some strange pink alien ship who kidnapped one of the Oracles, who are (going to be) a main element of Jibauni society. Humans would be paranoid about this, but the Jibauni are still welcoming-though they do so with wary thoughts.
-
-# Helping
-
-Contributions are welcome! As the README says, currently the most-needed help is making outfit sprites. See the [Image Creating](https://github.com/TheGiraffe3/Jibauni/wiki/Image-Creating) wiki page to learn more. 
+The Jibauni were created around 1000 AD, 2000 years before the beginning of the game.
+Development was quick, and they created hyperdrives and hyperspace-capable ships about a thousand years ago. A few years after that, a strange pink ship came through a wormhole. Being given permission to land on the current Jibauni capital planet of Baitoon, it did. The next day, it was gone - and one of the Oracles with it.
+After that, a group of Jibauni broke away from the main bunch and started their own faction. They called normal Jibauni Lazies, because they hadn't protected the Oracle. However, the normal Jibauni just call them the Rebels.
