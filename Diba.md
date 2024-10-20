@@ -30,6 +30,11 @@ The `Tamquaya` carries two fighters, like the Nest. But with eight Diba Lasers, 
 
 With four fighters and sixteen Diba Lasers, the `Tahquaya` is the capital ship of any Diba fleet, and is to the Diba as the Carrier is to humans.
 
+![Llama](https://github.com/TheGiraffe3/Jibauni/blob/master/images/ship/llama.png)
+
+The Llama is the Diba fighter. It has one limited-rotation gun, but a considerable amount of cargo space.
+Essentially a better-defended Boxwing, but autonomous.
+
 ## Battles
 
 The Diba have no war going on at the beginning of the game. During the Jibauni storyline they will invade the Jibauni. However, at the end of the storyline, the Diba are annihilated and the Alphas who control them disappear.
